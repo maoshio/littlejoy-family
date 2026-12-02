@@ -1,0 +1,41 @@
+name: Publish family website
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout app source
+        uses: actions/checkout@v4
+      - name: Download and verify complete media package
+        run: |
+          curl --fail --location --retry 3 --output /tmp/littlejoy-site.zip https://github.com/maoshio/littlejoy-family/releases/download/v1.0.0/littlejoy-site-v1.0.0.zip
+          echo 'fba81489c51fb225e1563e235eaf33c72c5a6bf104ab5fdc9d56caf68b02363c  /tmp/littlejoy-site.zip' | sha256sum --check
+          mkdir _site
+          unzip -q /tmp/littlejoy-site.zip -d _site
+          cp -- *.mjs *.js *.css *.html *.json *.webmanifest NOTICE.md README.md _site/
+          cp -- icon.svg icon-180.png icon-192.png icon-512.png _site/assets/
+          touch _site/.nojekyll
+          test "$(find _site/assets -name '*.mp3' | wc -l)" -eq 1036
+          test "$(find _site/assets -name '*.mp4' | wc -l)" -eq 3
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+      - name: Upload website
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Deploy website
+        id: deployment
+        uses: actions/deploy-pages@v5
