@@ -1,0 +1,254 @@
+{
+  "animals:bear": {
+    "src": "assets/audio/animals-bear.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-us-bear.ogg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "En-us-bear.ogg — Dvortygirl. CC BY-SA 3.0. MP3 supplied by Wikimedia Commons, downloaded unchanged.",
+    "word": "Bear"
+  },
+  "animals:bird": {
+    "src": "assets/audio/animals-bird.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-us-bird.ogg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "En-us-bird.ogg — Dvortygirl. CC BY-SA 3.0. MP3 supplied by Wikimedia Commons, downloaded unchanged.",
+    "word": "Bird"
+  },
+  "animals:cat": {
+    "src": "assets/audio/animals-cat.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-us-cat.ogg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "En-us-cat.ogg — Dvortygirl. CC BY-SA 3.0. Converted original OGG to MP3; no trimming or other changes.",
+    "word": "Cat"
+  },
+  "animals:dog": {
+    "src": "assets/audio/animals-dog.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-us-dog.ogg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "En-us-dog.ogg — Dvortygirl. CC BY-SA 3.0. Converted original OGG to MP3; no trimming or other changes.",
+    "word": "Dog"
+  },
+  "animals:duck": {
+    "src": "assets/audio/animals-duck.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-us-duck.ogg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "En-us-duck.ogg — Dvortygirl. CC BY-SA 3.0. MP3 supplied by Wikimedia Commons, downloaded unchanged.",
+    "word": "Duck"
+  },
+  "animals:rabbit": {
+    "src": "assets/audio/animals-rabbit.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-us-rabbit.ogg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "En-us-rabbit.ogg — Dvortygirl. CC BY-SA 3.0. MP3 supplied by Wikimedia Commons, downloaded unchanged.",
+    "word": "Rabbit"
+  },
+  "colors:blue": {
+    "src": "assets/audio/colors-blue.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-us-blue.ogg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "En-us-blue.ogg — Dvortygirl. CC BY-SA 3.0. MP3 supplied by Wikimedia Commons, downloaded unchanged.",
+    "word": "Blue"
+  },
+  "colors:green": {
+    "src": "assets/audio/colors-green.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-us-green.ogg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "En-us-green.ogg — Dvortygirl. CC BY-SA 3.0. MP3 supplied by Wikimedia Commons, downloaded unchanged.",
+    "word": "Green"
+  },
+  "colors:orange": {
+    "src": "assets/audio/colors-orange.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-uk-orange.ogg",
+    "license": "https://creativecommons.org/licenses/by/3.0/us/deed.en",
+    "credit": "En-uk-orange.ogg — Association Shtooka, Judith Franck. CC BY 3.0 us. MP3 supplied by Wikimedia Commons, downloaded unchanged.",
+    "word": "Orange"
+  },
+  "colors:purple": {
+    "src": "assets/audio/colors-purple.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-us-purple.ogg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "En-us-purple.ogg — Dvortygirl. CC BY-SA 3.0. MP3 supplied by Wikimedia Commons, downloaded unchanged.",
+    "word": "Purple"
+  },
+  "colors:red": {
+    "src": "assets/audio/colors-red.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-us-red.ogg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "En-us-red.ogg — Dvortygirl. CC BY-SA 3.0. Converted original OGG to MP3; no trimming or other changes.",
+    "word": "Red"
+  },
+  "colors:yellow": {
+    "src": "assets/audio/colors-yellow.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-us-yellow.ogg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "En-us-yellow.ogg — Dvortygirl. CC BY-SA 3.0. MP3 supplied by Wikimedia Commons, downloaded unchanged.",
+    "word": "Yellow"
+  },
+  "food:apple": {
+    "src": "assets/audio/food-apple.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-us-apple.ogg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "En-us-apple.ogg — Dvortygirl. CC BY-SA 3.0. MP3 supplied by Wikimedia Commons, downloaded unchanged.",
+    "word": "Apple"
+  },
+  "food:banana": {
+    "src": "assets/audio/food-banana.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-us-banana.ogg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "En-us-banana.ogg — Dvortygirl. CC BY-SA 3.0. MP3 supplied by Wikimedia Commons, downloaded unchanged.",
+    "word": "Banana"
+  },
+  "food:bread": {
+    "src": "assets/audio/food-bread.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-us-bread.ogg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "En-us-bread.ogg — Dvortygirl. CC BY-SA 3.0. Converted original OGG to MP3; no trimming or other changes.",
+    "word": "Bread"
+  },
+  "food:milk": {
+    "src": "assets/audio/food-milk.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-us-milk.ogg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "En-us-milk.ogg — Dvortygirl. CC BY-SA 3.0. MP3 supplied by Wikimedia Commons, downloaded unchanged.",
+    "word": "Milk"
+  },
+  "food:strawberry": {
+    "src": "assets/audio/food-strawberry.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-us-strawberry.ogg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "En-us-strawberry.ogg — Dvortygirl. CC BY-SA 3.0. Converted original OGG to MP3; no trimming or other changes.",
+    "word": "Strawberry"
+  },
+  "food:water": {
+    "src": "assets/audio/food-water.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-us-water.ogg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "En-us-water.ogg — Dvortygirl. CC BY-SA 3.0. Converted original OGG to MP3; no trimming or other changes.",
+    "word": "Water"
+  },
+  "hello:bye": {
+    "src": "assets/audio/hello-bye.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-us-bye.ogg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "En-us-bye.ogg — Dvortygirl. CC BY-SA 3.0. MP3 supplied by Wikimedia Commons, downloaded unchanged.",
+    "word": "Bye"
+  },
+  "hello:friend": {
+    "src": "assets/audio/hello-friend.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-us-friend.ogg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "En-us-friend.ogg — Dvortygirl. CC BY-SA 3.0. Converted original OGG to MP3; no trimming or other changes.",
+    "word": "Friend"
+  },
+  "hello:happy": {
+    "src": "assets/audio/hello-happy.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-us-happy.ogg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "En-us-happy.ogg — Dvortygirl. CC BY-SA 3.0. Converted original OGG to MP3; no trimming or other changes.",
+    "word": "Happy"
+  },
+  "hello:hello": {
+    "src": "assets/audio/hello-hello.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-us-hello.ogg",
+    "license": "https://commons.wikimedia.org/wiki/Template:PD-self",
+    "credit": "En-us-hello.ogg — Dvortygirl. Public domain (PD-self). Converted original OGG to MP3; no trimming or other changes.",
+    "word": "Hello"
+  },
+  "hello:please": {
+    "src": "assets/audio/hello-please.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-us-please.ogg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "En-us-please.ogg — Dvortygirl. CC BY-SA 3.0. Converted original OGG to MP3; no trimming or other changes.",
+    "word": "Please"
+  },
+  "hello:thanks": {
+    "src": "assets/audio/hello-thanks.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-au-thank_you.ogg",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0",
+    "credit": "En-au-thank_you.ogg — Commander Keane. CC BY-SA 4.0. MP3 supplied by Wikimedia Commons, downloaded unchanged.",
+    "word": "Thank you"
+  },
+  "nature:flower": {
+    "src": "assets/audio/nature-flower.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-us-flower.ogg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "En-us-flower.ogg — Dvortygirl. CC BY-SA 3.0. Converted original OGG to MP3; no trimming or other changes.",
+    "word": "Flower"
+  },
+  "nature:moon": {
+    "src": "assets/audio/nature-moon.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-us-moon.ogg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "En-us-moon.ogg — Dvortygirl. CC BY-SA 3.0. MP3 supplied by Wikimedia Commons, downloaded unchanged.",
+    "word": "Moon"
+  },
+  "nature:rain": {
+    "src": "assets/audio/nature-rain.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-us-rain.ogg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "En-us-rain.ogg — Dvortygirl. CC BY-SA 3.0. MP3 supplied by Wikimedia Commons, downloaded unchanged.",
+    "word": "Rain"
+  },
+  "nature:star": {
+    "src": "assets/audio/nature-star.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-us-star.ogg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "En-us-star.ogg — Dvortygirl (named in source description). CC BY-SA 3.0. Converted original OGG to MP3; no trimming or other changes.",
+    "word": "Star"
+  },
+  "nature:sun": {
+    "src": "assets/audio/nature-sun.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-us-Sun.ogg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "En-us-Sun.ogg — Dvortygirl. CC BY-SA 3.0. MP3 supplied by Wikimedia Commons, downloaded unchanged.",
+    "word": "Sun"
+  },
+  "nature:tree": {
+    "src": "assets/audio/nature-tree.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-us-tree.ogg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "En-us-tree.ogg — Dvortygirl. CC BY-SA 3.0. Converted original OGG to MP3; no trimming or other changes.",
+    "word": "Tree"
+  },
+  "numbers:five": {
+    "src": "assets/audio/numbers-five.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-us-five.ogg",
+    "license": "https://commons.wikimedia.org/wiki/Template:PD-self",
+    "credit": "En-us-five.ogg — Dvortygirl. Public domain (PD-self). MP3 supplied by Wikimedia Commons, downloaded unchanged.",
+    "word": "Five"
+  },
+  "numbers:four": {
+    "src": "assets/audio/numbers-four.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-us-four.ogg",
+    "license": "https://commons.wikimedia.org/wiki/Template:PD-self",
+    "credit": "En-us-four.ogg — Dvortygirl. Public domain (PD-self). MP3 supplied by Wikimedia Commons, downloaded unchanged.",
+    "word": "Four"
+  },
+  "numbers:one": {
+    "src": "assets/audio/numbers-one.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-us-one.ogg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "En-us-one.ogg — Dvortygirl. CC BY-SA 3.0. MP3 supplied by Wikimedia Commons, downloaded unchanged.",
+    "word": "One"
+  },
+  "numbers:six": {
+    "src": "assets/audio/numbers-six.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-us-six.ogg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "En-us-six.ogg — TheDaveRoss (named in source description). CC BY-SA 3.0. Converted original OGG to MP3; no trimming or other changes.",
+    "word": "Six"
+  },
+  "numbers:three": {
+    "src": "assets/audio/numbers-three.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-us-three.ogg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "En-us-three.ogg — Dvortygirl. CC BY-SA 3.0. MP3 supplied by Wikimedia Commons, downloaded unchanged.",
+    "word": "Three"
+  },
+  "numbers:two": {
+    "src": "assets/audio/numbers-two.mp3",
+    "source": "https://commons.wikimedia.org/wiki/File:En-us-two.ogg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "credit": "En-us-two.ogg — Dvortygirl. CC BY-SA 3.0. MP3 supplied by Wikimedia Commons, downloaded unchanged.",
+    "word": "Two"
+  }
+}

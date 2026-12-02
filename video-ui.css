@@ -1,0 +1,28 @@
+.movie-controls[hidden],.movie-settings[hidden]{display:none}
+.custom-player{position:relative;isolation:isolate;background:#151414;overflow:hidden}
+.custom-player video{display:block;width:100%;height:100%;object-fit:contain;cursor:pointer}
+.movie-controls{position:absolute;inset:0;pointer-events:none;color:#fff}
+.movie-toolbar{display:flex;align-items:center;gap:16px;padding:16px 18px 35px;background:linear-gradient(#0009,transparent)}
+.movie-toolbar strong{font-size:18px;font-weight:500;white-space:nowrap;text-overflow:ellipsis;overflow:hidden;flex:1;text-align:left}
+.movie-toolbar button,.movie-controlbar button{display:grid;place-items:center;pointer-events:auto;min-width:44px;min-height:44px;padding:8px;color:#fff;border-radius:50%;background:#0001}
+.movie-toolbar button:first-child .icon{transform:rotate(180deg)}
+.movie-toolbar button:last-child span{font-size:20px;letter-spacing:3px}
+.movie-toolbar .icon,.movie-controlbar .icon{width:25px;height:25px;stroke-width:2.2}
+.movie-controlbar{position:absolute;bottom:0;left:0;right:0;display:flex;align-items:center;gap:13px;padding:36px 17px 12px;background:linear-gradient(transparent,#000a)}
+.movie-controlbar [data-player=toggle] .icon{fill:currentColor}
+.movie-time{font-variant-numeric:tabular-nums;font-size:14px;min-width:36px}
+.movie-controlbar input{--watched:0%;appearance:none;-webkit-appearance:none;pointer-events:auto;min-width:0;flex:1;border-radius:20px;height:5px;background:linear-gradient(to right,#ff6900 0 var(--watched),#ffffff8c var(--watched) 100%);cursor:pointer;margin:18px 0}
+.movie-controlbar input::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;width:19px;height:19px;border-radius:50%;background:#ff6900;border:5px solid white;box-shadow:0 1px 5px #0004}
+.movie-controlbar input::-moz-range-thumb{width:10px;height:10px;border-radius:50%;background:#ff6900;border:5px solid white}
+.movie-settings{position:absolute;right:22px;top:70px;pointer-events:auto;background:#292725f5;padding:18px;border-radius:16px;box-shadow:0 8px 24px #0004;min-width:215px;z-index:2}
+.movie-settings label{display:flex;gap:18px;align-items:center;font-size:15px}.movie-settings select{color:#fff;background:#49433f;border:0;border-radius:8px;padding:8px;font-size:14px}.movie-settings p{color:#bfb5ac;font-size:13px;margin-top:15px}
+.modal:has(.custom-player)>.close-modal{display:none}
+.custom-player .screen-off,.custom-player .video-error{z-index:3}
+.custom-player .screen-off{background:#252323;color:#fff}.custom-player .screen-off p{color:#aaa09a}
+.custom-player:fullscreen{width:100vw;height:100dvh;aspect-ratio:auto;border-radius:0!important;display:grid;place-items:center}
+.custom-player:fullscreen video{width:100%;height:100%}
+@media(max-width:700px){.movie-toolbar{padding:5px 6px 20px;gap:4px}.movie-toolbar strong{font-size:14px}.movie-toolbar .icon,.movie-controlbar .icon{width:22px;height:22px}.movie-controlbar{gap:6px;padding:22px 6px 3px}.movie-controlbar button{min-width:36px;min-height:40px;padding:6px}.movie-time{font-size:12px;min-width:31px}.movie-controlbar input::-webkit-slider-thumb{width:17px;height:17px;border-width:4px}.movie-settings{top:48px;right:10px;padding:12px;min-width:190px}.movie-settings p{margin-top:8px;font-size:12px}.custom-player .screen-off{gap:8px}.custom-player .screen-off>.icon{width:30px;height:30px}.custom-player .screen-off h3{font-size:16px}.custom-player .screen-off p{font-size:12px}.custom-player .screen-off .secondary{padding:7px 12px;min-height:34px;font-size:13px}}
+/* Both header actions remain available on compact tablets and landscape phones. */
+@media(min-width:471px) and (max-width:700px){.top-actions .header-circle:first-child{display:grid}.top-tabs{width:210px;left:53%}.top-tabs button{font-size:16px;padding:0 5px}.top-tabs button img{width:30px;height:30px}.profile strong{font-size:16px;max-width:70px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.profile>img{width:42px;height:42px}.top-actions{gap:5px}.header-circle{width:38px;height:38px}}
+
+.search-return{display:inline-flex;align-items:center;gap:5px;margin-top:12px;color:#91877e;font-size:14px;padding:6px 0}.search-return .icon{transform:rotate(180deg);width:17px}
