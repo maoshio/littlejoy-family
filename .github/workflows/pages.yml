@@ -1,4 +1,4 @@
-name: Publish family website
+name: Publish complete family website
 on:
   push:
     branches: [main]
@@ -14,22 +14,52 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout app source
+      - name: Checkout current family app
         uses: actions/checkout@v4
-      - name: Download and verify complete media package
+      - name: Checkout the fixed approved reading publication
+        uses: actions/checkout@v4
+        with:
+          repository: maoshio/abc-reading-family
+          ref: e59ef7320af23012564d1c827dde680802782ddb
+          path: _reading-source
+      - name: Verify and restore all original reading content
+        working-directory: _reading-source
+        run: |
+          echo '2b889a86a2a727daf54dd6b3555392f1eaa1f619bf89db62b4813b2dd59f42ea  build-site.py' | sha256sum --check
+          python3 build-site.py
+      - name: Restore verified root media and current root app
         run: |
           curl --fail --location --retry 3 --output /tmp/littlejoy-site.zip https://github.com/maoshio/littlejoy-family/releases/download/v1.0.0/littlejoy-site-v1.0.0.zip
           echo 'fba81489c51fb225e1563e235eaf33c72c5a6bf104ab5fdc9d56caf68b02363c  /tmp/littlejoy-site.zip' | sha256sum --check
-          mkdir _site
-          unzip -q /tmp/littlejoy-site.zip -d _site
-          cp -- *.mjs *.js *.css *.html *.json *.webmanifest NOTICE.md README.md _site/
-          cp -- icon.svg icon-180.png icon-192.png icon-512.png _site/assets/
-          touch _site/.nojekyll
-          test "$(find _site/assets -name '*.mp3' | wc -l)" -eq 1036
-          test "$(find _site/assets -name '*.mp4' | wc -l)" -eq 3
+          mkdir _root-site
+          unzip -q /tmp/littlejoy-site.zip -d _root-site
+          python3 - <<'PY'
+          import hashlib, json
+          from pathlib import Path
+          from zipfile import ZipFile
+          manifest = json.loads(Path('unified-site-manifest.json').read_text())
+          package = Path('root-code-v1.zip')
+          expected = manifest['rootCode']
+          assert package.stat().st_size == expected['bytes'], 'Root code package size differs'
+          assert hashlib.sha256(package.read_bytes()).hexdigest() == expected['sha256'], 'Root code package checksum differs'
+          icons = {'assets/icon.svg', 'assets/icon-180.png', 'assets/icon-192.png', 'assets/icon-512.png'}
+          files = {row['path'] for row in manifest['files'] if '/' not in row['path'] or row['path'] in icons}
+          with ZipFile(package) as archive:
+              names = archive.namelist()
+              assert len(names) == len(set(names)) == expected['files'] and set(names) == files, 'Root code package file set differs'
+          PY
+          unzip -oq root-code-v1.zip -d _root-site
+      - name: Assemble and verify every file in both complete apps
+        run: |
+          python3 assemble-unified-site.py assemble \
+            --root-site _root-site \
+            --reading-base _reading-source/_site \
+            --manifest unified-site-manifest.json \
+            --overlay reading-overlay-v1.zip \
+            --output _site
       - name: Setup Pages
         uses: actions/configure-pages@v5
-      - name: Upload website
+      - name: Upload verified website
         uses: actions/upload-pages-artifact@v3
         with:
           path: _site
