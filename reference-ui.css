@@ -12,3 +12,5 @@
 
 /* Independent family identity; keep the existing child navigation and layout. */
 .family-heading{display:flex;flex-direction:column;gap:9px}.family-project-note{font-size:12px;font-weight:400;line-height:1.6;color:#75685b;max-width:390px}.today-heading{flex-wrap:wrap;gap:18px}
+
+.family-dedication{color:#a15d2f;font-size:18px;font-weight:700;letter-spacing:2px}.family-heading h1{font-size:32px}@media(max-width:500px){.family-heading h1{font-size:29px}}
