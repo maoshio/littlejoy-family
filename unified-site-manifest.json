@@ -19,13 +19,13 @@
   },
   "overlay": {
     "file": "reading-overlay-v1.zip",
-    "bytes": 6794096,
-    "sha256": "e3687f513a38e563002b028ea99e0ca8070d8ed7cdbf10c0a96774da05f5c4f0",
+    "bytes": 6794246,
+    "sha256": "2abef14d4c1ffbbea4796fe1a7a711649c9aff1354b18eb998b0ebdffe337fa6",
     "files": 115
   },
   "counts": {
     "files": 2914,
-    "bytes": 468110824,
+    "bytes": 468111210,
     "rootMp3": 1036,
     "readingMp3": 781,
     "mp4": 3
@@ -20172,8 +20172,8 @@
     },
     {
       "path": "reading/family-switch.css",
-      "bytes": 3121,
-      "sha256": "be57dcd9896e5cacbc8fb06f88a2b44e4bd7756e22a5d3a6ce5b844cad4185bd",
+      "bytes": 3507,
+      "sha256": "4e8501a94a0eb05799832b592e33178d196e2661f3052bcc37b02684ee4a7dba",
       "source": "overlay",
       "sourcePath": "reading/family-switch.css"
     },
@@ -20320,7 +20320,7 @@
     {
       "path": "reading/sw.js",
       "bytes": 53160,
-      "sha256": "9acd97e9baa9a89440cb1bcd58a0a87913dfed48b5853c975b6a3aa3e53afb15",
+      "sha256": "01030c9a56e76b6a5dd44770ef64c4b08d9c70a2289cab691888513feb462559",
       "source": "overlay",
       "sourcePath": "reading/sw.js"
     },
